@@ -1,0 +1,26 @@
+{
+  "id": "parallax-tiles",
+  "title": "Parallax Tiles",
+  "description": "Creates a sense of parallax and depth of motion for tiles, based on the position of the canvas view. Updated for Foundry VTT v14.",
+  "version": "0.2.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "EndlesNights",
+      "url": "https://github.com/EndlesNights",
+      "flags": {}
+    },
+    {
+      "name": "Nioret",
+      "url": "https://github.com/Nioret",
+      "flags": {}
+    }
+  ],
+  "esmodules": ["main.js"],
+  "url": "https://github.com/Nioret/Nioret-s-Parallax",
+  "manifest": "https://raw.githubusercontent.com/Nioret/Nioret-s-Parallax/main/module.json",
+  "download": "https://raw.githubusercontent.com/Nioret/Nioret-s-Parallax/main/dist/parallax-tiles.zip"
+}
